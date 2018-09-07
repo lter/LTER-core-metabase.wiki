@@ -1,5 +1,5 @@
 # LTER-core-metabase wiki
-This is a test of how well wike works for user documentation. 
+This is a test of how well wiki works for user documentation. 
 
 ## Background:
 Copied the below from stackoverflow. But I do not see this in the git docs.
@@ -20,3 +20,11 @@ By default anyone who is a collaborator can edit the wiki and the ability to edi
 Some people like this method of operation for documentation. Some people prefer keeping the documentation in the main repository (or in a documentation repository that is a peer of the main one). I'm in the latter camp because I like managing documentation using the same tools as everything else.
 
 GitHub Pages isn't specifically a mechanism for editing or maintaining documentation, though it is often used for that as well. It is a system whereby one can easily publish the contents of a repository (not a wiki) on a website.
+
+
+## conclusions
+Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (checkouts, etc.). Wiki is probably has less activation energy.  
+
+Issues to resolve:
+1. how to make the wiki prominent though, if you want people to go there first. 
+2. is it duplicated documentation? e.g., when there is integrated code documentation, in R. or can you link the two?
