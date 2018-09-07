@@ -22,9 +22,9 @@ Some people like this method of operation for documentation. Some people prefer 
 GitHub Pages isn't specifically a mechanism for editing or maintaining documentation, though it is often used for that as well. It is a system whereby one can easily publish the contents of a repository (not a wiki) on a website.
 
 
-## conclusions
-Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (clones, push etc.). Wiki is probably has lower activation energy.  
+### conclusions
+Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (clones, push etc.). they are for coders. Wiki is probably has lower activation energy, and might be better for non-coders.  
 
-Issues to resolve:
-1. how to make the wiki prominent though, if you want people to go there first. 
+## Issues to resolve:
+1. how to make the wiki prominent, if you want people to go there first. 
 2. is it duplicated documentation? e.g., when there is integrated code documentation, in R. or can you link the two?
