@@ -23,7 +23,7 @@ GitHub Pages isn't specifically a mechanism for editing or maintaining documenta
 
 
 ## conclusions
-Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (checkouts, etc.). Wiki is probably has less activation energy.  
+Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (clones, push etc.). Wiki is probably has lower activation energy.  
 
 Issues to resolve:
 1. how to make the wiki prominent though, if you want people to go there first. 
