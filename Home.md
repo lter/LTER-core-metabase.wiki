@@ -26,5 +26,5 @@ GitHub Pages isn't specifically a mechanism for editing or maintaining documenta
 Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (clones, push etc.). they are for coders. Wiki is probably has lower activation energy, and might be better for non-coders (and it has an editor). It looks like you can clone the wiki alone, see box at right.
 
 ## Issues to resolve:
-1. how would you make the wiki prominent, if you want people to go there first. maybe just add to the project description?
+1. how would you make the wiki prominent, if you want people to go there first. maybe just add to the repository description?
 2. is it duplicated documentation? e.g., when there is integrated code documentation, in R. or can you link the two?
