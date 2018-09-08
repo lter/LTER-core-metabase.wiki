@@ -1,6 +1,7 @@
 # Metabase History
 
-![Metabase history](Metabase_history.png)
+
+![Metabase history](https://github.com/mobb/ucsb_metabase_documentation/blob/master/background/Metabase_history.png)
 
 
 <table>
