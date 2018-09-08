@@ -23,7 +23,7 @@ GitHub Pages isn't specifically a mechanism for editing or maintaining documenta
 
 
 ### conclusions (mob's)
-Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with a whole lot of overhead (clones, push etc.). they are for coders. Wiki is probably has lower activation energy, and might be better for non-coders (and it has an editor). It looks like you can clone the wiki alone, see box at right.
+Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with overhead (clones, push - and jekyll if you dive way in); they are for coders. Wiki is probably has lower activation energy, and might be better for non-coders (and has an editor), but you have less layout options. It looks like you can clone the wiki alone, see box at right.
 
 ## Issues to resolve:
 1. how would you make the wiki prominent, if you want people to go there first. maybe just add to the repository description?
