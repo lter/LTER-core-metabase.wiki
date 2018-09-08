@@ -5,9 +5,9 @@ This is a test of how well wiki works for user documentation.
 Copied the below from stackoverflow. But I do not see this in the git docs.
 https://stackoverflow.com/questions/32430473/what-are-the-main-functionality-differences-between-github-wiki-and-readme
 
-* Readme.md is the packaging
-* wiki pages is made for development/contributors documentation
-* gh-pages branch hosts user documentation
+* **Readme.md** is the packaging
+* **wiki pages** is made for development/contributors documentation
+* **gh-pages** branch hosts user documentation
 
 copied the below from: 
 https://github.community/t5/How-to-use-Git-and-GitHub/Github-wiki-pages-vs-markdown-html-in-main-repository/td-p/2106
