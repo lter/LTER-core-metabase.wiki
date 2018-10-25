@@ -2,12 +2,12 @@
 This is a test of how well wiki works for user documentation. 
 
 ## Background:
-Copied the below from stackoverflow. But I do not see this in the git docs.
+Copied the below from stackoverflow. But I do not see this in the git docs, so do not know the source, so it's likely to be one writer's opinion.
 https://stackoverflow.com/questions/32430473/what-are-the-main-functionality-differences-between-github-wiki-and-readme
 
 * **Readme.md** is the packaging
 * **wiki pages** is made for development/contributors documentation
-* **gh-pages** branch hosts user documentation
+* **gh-pages** branch hosts user documentation (note: gh-pages are for building entire websites)
 
 copied the below from: 
 https://github.community/t5/How-to-use-Git-and-GitHub/Github-wiki-pages-vs-markdown-html-in-main-repository/td-p/2106
