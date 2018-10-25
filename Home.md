@@ -14,7 +14,8 @@ https://github.community/t5/How-to-use-Git-and-GitHub/Github-wiki-pages-vs-markd
 
 Wiki pages can be edited much more freely than files in the main repository.
 
-They don't require a pull request or create a commit in the main repository
+They don't require a pull request or create a commit in the main repository.
+
 By default anyone who is a collaborator can edit the wiki and the ability to edit the wiki can be made completely open separate from the main repository
  
 Some people like this method of operation for documentation. Some people prefer keeping the documentation in the main repository (or in a documentation repository that is a peer of the main one). I'm in the latter camp because I like managing documentation using the same tools as everything else.
@@ -22,8 +23,8 @@ Some people like this method of operation for documentation. Some people prefer 
 GitHub Pages isn't specifically a mechanism for editing or maintaining documentation, though it is often used for that as well. It is a system whereby one can easily publish the contents of a repository (not a wiki) on a website.
 
 
-### conclusions (mob's)
-Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with overhead (clones, push - and jekyll if you dive way in); they are for coders. Wiki is probably has lower activation energy, and might be better for non-coders (and has an editor), but you have less layout options. It looks like you can clone the wiki alone, see box at right.
+### Conclusions (mob's)
+Certainly if you want to build a website that's attached to a project, github-pages are a good option. but they come with overhead (clone, push - and Jekyll if you dive way in); gh-pages can be written in markdown, but organizing them is for coders. Wiki is probably has lower activation energy, and might be better for non-coders (it an editor), but you have less layout options. It looks like you can clone the wiki alone, see box at right.
 
 ## things to figure out:
 1. how would you make the wiki prominent, if you want people to go there first. maybe just add to the repository description?
