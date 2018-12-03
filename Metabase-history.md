@@ -209,3 +209,20 @@ tbd
 
 **SBC LTER modifications**:
 tbd
+
+## Core Metabase compared to the full GCE Metabase
+
+LTER-core-metabase isn't a pure subset of Metabase. It combines separate Metabase tables into a single table in some cases, and opts for a single field like instrumentDescription instead of separate tables for instrument model information and calibration and parameters for example. Another example: Metabase allows you to describe individual method steps in a separate table, whereas LTER-core-metabase relies on an external Word document in which you could outline individual method steps if you wanted.  LTER-core-metabase is intended to accommodate basic dataset description needs with a focus on supporting EML generation and leaves other content to be handled by a given site or project.
+
+Metabase supports these broad categories of information while LTER-core-metabase does not (at least not directly):
+
+* Projects, like a DNA sampling project that happened for a few years under your LTER
+* Links to species
+* Links to publications
+* Supplemental info, like data anomalies, materials, dataset usage notes, general comments
+* Demographic info for personnel. This was included in Metabase for NSF reporting; however, now that NSF emails project personnel directly to ask for this information, it is not as critical to store demographic details in the database.
+* Supervisor and committee member details for personnel
+* NSF-funded project list for personnel
+* Polygons to represent geographic areas
+* More detail on geographic descriptions, like site history, hydrography, geology, etc., and site coordinates in decimal degrees, DMS, and UTM coordinates
+* Website supporting materials like web map identifiers, map filenames and formats, personnel profile pages, links to profile pictures
