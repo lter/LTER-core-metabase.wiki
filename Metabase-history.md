@@ -226,3 +226,7 @@ Metabase supports these broad categories of information while LTER-core-metabase
 * Polygons to represent geographic areas
 * More detail on geographic descriptions, like site history, hydrography, geology, etc., and site coordinates in decimal degrees, DMS, and UTM coordinates
 * Website supporting materials like web map identifiers, map filenames and formats, personnel profile pages, links to profile pictures
+
+
+## Do you anticipate needing these features?
+These sorts of features (e.g., as in original GCE Metabase) can be added to LTER-core-metabase as extensions. Best practice is to explore what has been done already in your community, and look for ways to adopt common solutions. See the full documentation and issues list for suggested features.
